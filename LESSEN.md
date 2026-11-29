@@ -55,3 +55,19 @@ Meten op een nieuwe video: `python -m pipeline.stemanalyse review/<map>/<id>.mp4
 Eerst versneld (atempo 1.12) + alle pauzes tot 0,18 s + 0,08 s tussen scènes = 3,8 woorden/s: de gebruiker vond
 het "gehaast, alsof hij aan het lopen is". Nu: niet versnellen (CB_TEMPO 1.0), alleen pauzes > 0,45 s inkorten tot
 0,3 s, 0,2 s tussen scènes = 3,4 woorden/s. Richtwaarde: 3,2-3,5 woorden/s. Sneller gaan = meestal niet beter.
+
+## Accountoverzicht 22-28/11 (export van de gebruiker, 29/11)
+| Datum | Views | Profielbezoeken | Likes | Reacties | Shares |
+|---|---|---|---|---|---|
+| 22/11 | 0 | 0 | 0 | 0 | 0 |
+| 23/11 | 471 | 24 | 14 | 0 | 4 |
+| 24/11 | 437 | 6 | 12 | 0 | 0 |
+| 25/11 | 54 | 2 | 3 | 0 | 0 |
+| 26/11 | 7 | 1 | 0 | 0 | 0 |
+| 27/11 | 296 | 0 | 15 | 0 | 2 |
+| 28/11 | 51 | 6 | 2 | 0 | 1 |
+Totaal: 1.316 views, 46 likes (3,5%), 0 reacties, 7 shares, 39 profielbezoeken.
+- Views komen er alleen op dagen met een nieuwe upload; zonder upload zakt het naar ±50 of minder → elke dag posten.
+- 0 reacties: elke video moet een concrete vraag stellen die makkelijk te beantwoorden is.
+- Geld: Creator Rewards is volgens de bronnen niet beschikbaar in België (en vraagt 10.000 volgers + 100.000
+  views/30 dagen). YouTube Shorts (YouTube-partnerprogramma werkt wel in België) is de snelste extra kans.
